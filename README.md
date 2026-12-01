@@ -2,7 +2,7 @@
 
 Aqui ficam as minhas anotações e exercícios de estudo para a minha carreira em cibersegurança.
 
-**Observações:** tenho **13 anos** (em 2026) e já estou estudando porque eu realmente quero entrar nessa área. Sei um pouco de HTML e CSS bem básico e tenho alguma experiência com programação em Python. Meu inglês é **básico**, mas está indo para o intermediário, então já consigo ler alguns artigos nessa língua, já que a maior parte do conteúdo de cibersegurança está em inglês.
+**Observações:** Estudo desde cedo e já estou estudando porque eu realmente quero entrar nessa área. Sei um pouco de HTML e CSS bem básico e tenho alguma experiência com programação em Python. Meu inglês é **básico**, mas está indo para o intermediário, então já consigo ler alguns artigos nessa língua, já que a maior parte do conteúdo de cibersegurança está em inglês.
 
 ## O que eu estudei em geral
 
